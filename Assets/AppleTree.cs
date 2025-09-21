@@ -9,8 +9,8 @@ public class AppleTree : MonoBehaviour
     public GameObject applePrefab;
     public GameObject treeBranchPrefab;
     public float speed = 1f;
-    public float leftAndRightEdge = 10f;
-    public float changeDirChance = 0.1f;
+    public float leftAndRightEdge = 24f;
+    public float changeDirChance = 0.0052f;
     public float appleDropDelay = 1f;
     public float treeBranchChance = 0f;
 

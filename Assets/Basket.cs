@@ -28,7 +28,7 @@ public class Basket : MonoBehaviour
             roundCounter.scoreBR += 100;
 
             HighScore.TRY_SET_HIGH_SCORE(scoreCounter.score);
-            if ((roundCounter.scoreBR >= roundCounter.roundMilestone) && (roundCounter.round < 4))
+            if (roundCounter.scoreBR >= roundCounter.scoreMileStone)
             {
                 roundCounter.makeMeHarder();
             }

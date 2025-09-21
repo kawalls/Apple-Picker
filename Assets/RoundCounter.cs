@@ -8,7 +8,7 @@ public class RoundCounter : MonoBehaviour
     // Start is called before the first frame update
     private AppleTree appleTree;
     public int round = 1;
-    public int roundMilestone = 2700;
+    public int scoreMileStone = 900;
     public int scoreBR = 0;
     private Text uiText;
     void Start()
@@ -26,10 +26,9 @@ public class RoundCounter : MonoBehaviour
 
     public void makeMeHarder()
     {
-        round++;
-        appleTree.appleDropDelay -= 0.25f;
-        appleTree.speed *= 2.8f;
-        appleTree.treeBranchChance += 0.025f;
+        appleTree.appleDropDelay = (appleTree.appleDropDelay >= 0.15f) ? (appleTree.appleDropDelay - 0.05f) : appleTree.appleDropDelay;
+        appleTree.speed = (Mathf.Abs(appleTree.speed) < 15f) ? (appleTree.speed * 1.35f) : appleTree.speed;
+        appleTree.treeBranchChance = (appleTree.treeBranchChance <= 0.20f) ? (appleTree.treeBranchChance + 0.02f) : appleTree.treeBranchChance;
         scoreBR = 0;
     }
 }

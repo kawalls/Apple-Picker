@@ -6,7 +6,13 @@ using UnityEngine.SceneManagement;
 public class ApplePicker : MonoBehaviour
 {
     // Start is called before the first frame update
+
+
+
     [Header("Inscribed")]
+    public RoundCounter roundCounter;
+    public AppleTree appleTree;
+    public ScoreCounter scoreCounter;
     public GameObject basketPrefab;
     public int numBaskets = 4;
     public float basketBottomY = -14f;
@@ -14,6 +20,16 @@ public class ApplePicker : MonoBehaviour
     public List<GameObject> basketList;
     void Start()
     {
+
+        GameObject roundGO = GameObject.Find("Round");
+        roundCounter = roundGO.GetComponent<RoundCounter>();
+
+        GameObject apGO = GameObject.Find("AppleTree");
+        appleTree = apGO.GetComponent<AppleTree>();
+
+        GameObject scoreGO = GameObject.Find("ScoreCounter");
+        scoreCounter = scoreGO.GetComponent<ScoreCounter>();
+
         basketList = new List<GameObject>();
         for (int i = 0; i < numBaskets; i++)
         {
@@ -39,6 +55,13 @@ public class ApplePicker : MonoBehaviour
             Destroy(tempGO);
         }
 
+        roundCounter.round++;
+        roundCounter.scoreBR = 0;
+        scoreCounter.score = 0;
+
+        appleTree.speed = 1f;
+        appleTree.appleDropDelay = 1f;
+        appleTree.treeBranchChance = 0f;
 
         int basketIndex = basketList.Count - 1;
         GameObject basketGO = basketList[basketIndex];

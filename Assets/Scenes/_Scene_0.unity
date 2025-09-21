@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 705507994}
-  m_IndirectSpecularColor: {r: 0.18028378, g: 0.22571412, b: 0.30692285, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657898, g: 0.4964133, b: 0.5748178, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -382,6 +382,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcc17c71549f4d48bf8bbc610feffad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  roundCounter: {fileID: 0}
+  appleTree: {fileID: 0}
+  scoreCounter: {fileID: 0}
   basketPrefab: {fileID: 6733919511768604466, guid: 43454c30477c65a40b4153ccfe0304a4, type: 3}
   numBaskets: 4
   basketBottomY: -14
@@ -480,7 +483,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6caba577cb9f1534a9dfba7e0f841d0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  resetHighScoreNow: 0
+  resetHighScoreNow: 1
 --- !u!1 &1260380278
 GameObject:
   m_ObjectHideFlags: 0
@@ -680,7 +683,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   round: 1
-  roundMilestone: 2700
+  scoreMileStone: 900
   scoreBR: 0
 --- !u!1 &1579833772
 GameObject:
